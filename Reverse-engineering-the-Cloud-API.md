@@ -9,9 +9,15 @@ How to create a Token:
 TBD
 
 So far, we have the following known endpoints:
+
 `GET https://cloud.reef-beat.com/reef-run/{PUMP_ID}/pump/settings` Get DC pump settings
+
 `PUT https://cloud.reef-beat.com/reef-run/{PUMP_ID}/pump/settings` Update DC pump settings
+
 `GET https://cloud.reef-beat.com/reef-lights/library` List ReefLights
+
 `GET https://cloud.reef-beat.com/reef-wave/library` List ReefWave
+
 `GET https://cloud.reef-beat.com/reef-dosing/library` List ReefDosing
+
 `GET https://cloud.reef-beat.com/reef-dosing/bundled-supplements/reef_care` TBD
