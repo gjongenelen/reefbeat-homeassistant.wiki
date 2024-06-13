@@ -6,7 +6,24 @@ Authorization:
 All the requests made to the cloud-api need an Authorization header. Requests to local device do not need this header, although this might change in the future (lets hope so).
 
 How to create a Token:
-TBD
+POST https://cloud.reef-beat.com/oauth/token
+Payload:
+```
+grant_type: password
+password:   {{YOUR_PASSWORD}}
+username:   {{YOUR_USERNAME/EMAIL}}
+```
+Response:
+```
+{
+    "access_token": "...",
+    ...
+    "refresh_token": "...",
+    ...
+}
+```
+Use access_token for your authenticated requests
+
 
 So far, we have the following known endpoints:
 
