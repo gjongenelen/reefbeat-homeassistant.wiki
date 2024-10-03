@@ -7,6 +7,10 @@ All the requests made to the cloud-api need an Authorization header. Requests to
 
 How to create a Token:
 POST https://cloud.reef-beat.com/oauth/token
+Headers:
+```
+Authorization: Basic Z0ZqSHRKcGE6Qzlmb2d3cmpEV09SVDJHWQ== (this is a client authorization (reefbeat-app))
+```
 Payload:
 ```
 grant_type: password
